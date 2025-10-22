@@ -1,0 +1,1 @@
+Git auxiliary readme added
